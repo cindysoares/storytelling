@@ -13,7 +13,7 @@ A simple web application that displays an image based on a status stored on the 
 
 ## How it works
 
-The `GET /bibivaiafeira` page displays the image associated with the current status. The browser keeps an SSE connection open at `/api/events`. When the status changes, the server sends an event and the page switches images **without reloading**.
+The `GET /onceuponatime` page displays the image associated with the current status. The browser keeps an SSE connection open at `/api/events`. When the status changes, the server sends an event and the page switches images **without reloading**.
 
 Supported statuses:
 
@@ -45,7 +45,7 @@ uvicorn app.main:app --reload
 
 Open:
 
-- Page: http://localhost:8000/bibivaiafeira
+- Page: http://localhost:8000/onceuponatime
 - API documentation: http://localhost:8000/docs
 - Health check: http://localhost:8000/health
 
@@ -74,10 +74,10 @@ Example response:
 
 ### Update the status
 
-The `POST /bibivaiafeira` endpoint accepts the status as a query parameter:
+The `POST /onceuponatime` endpoint accepts the status as a query parameter:
 
 ```bash
-curl -X POST "http://localhost:8000/bibivaiafeira?status=products"
+curl -X POST "http://localhost:8000/onceuponatime?status=products"
 ```
 
 Example response fields (the response also includes a `message` field containing a success message in Portuguese):
@@ -126,7 +126,7 @@ Create a GitHub repository and push the project files to its root, excluding cre
 After deployment, the page will be available at:
 
 ```text
-https://YOUR-SERVICE.onrender.com/bibivaiafeira
+https://YOUR-SERVICE.onrender.com/onceuponatime
 ```
 
 The service name and subdomain depend on availability on Render. To include `storytelling` in the domain, choose a service name such as `storytelling-bibivaiafeira`, if available. A custom `.com.br` domain must be registered separately.

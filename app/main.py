@@ -67,7 +67,7 @@ app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 templates = Jinja2Templates(directory=BASE_DIR / "templates")
 
 
-@app.get("/bibivaiafeira", response_class=HTMLResponse, include_in_schema=False)
+@app.get("/onceuponatime", response_class=HTMLResponse, include_in_schema=False)
 def home(request: Request):
     with SessionLocal() as db:
         status = read_current_status(db)
@@ -78,7 +78,7 @@ def home(request: Request):
     )
 
 
-@app.post("/bibivaiafeira")
+@app.post("/onceuponatime")
 def update_status(status: StoryStatus = Query(..., description="Novo status da história")):
     with SessionLocal() as db:
         record = db.get(CurrentStatus, 1)
