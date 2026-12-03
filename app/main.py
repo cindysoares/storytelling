@@ -31,6 +31,7 @@ class StoryStatus(str, Enum):
     oquelevar = "oquelevar"
     resort = "resort"
     transfer = "transfer"
+    decolar = "decolar"
 
 
 STATUS_IMAGES = {
@@ -45,6 +46,7 @@ STATUS_IMAGES = {
     StoryStatus.oquelevar.value: "/static/images/oquelevar.jpg",
     StoryStatus.resort.value: "/static/images/resort.jpg",
     StoryStatus.transfer.value: "/static/images/transfer.jpg",
+    StoryStatus.decolar.value: "/static/images/decolar.jpg",
 }
 
 

@@ -28,6 +28,7 @@ Supported statuses:
 - `oquelevar`
 - `resort`
 - `transfer`
+- `decolar`
 
 The images are in `app/static/images/`. Each supported status uses a JPG with the same name (for example, `despachar` uses `despachar.jpg`). Keep these filenames when replacing images, or update the mapping in `app/main.py`.
 
@@ -94,7 +95,7 @@ Example response fields (the response also includes a `message` field containing
 }
 ```
 
-Allowed values: `start`, `products`, `purchase`, `continue`, `pastelaria`, `bibivaiafeira`, `despachar`, `malafeita`, `oquelevar`, `resort`, `transfer`. An invalid value returns HTTP 422 through FastAPI's automatic validation.
+Allowed values: `start`, `products`, `purchase`, `continue`, `pastelaria`, `bibivaiafeira`, `despachar`, `malafeita`, `oquelevar`, `resort`, `transfer`, `decolar`. An invalid value returns HTTP 422 through FastAPI's automatic validation.
 
 ### Real-time updates
 
@@ -168,7 +169,8 @@ The service name and subdomain depend on availability on Render. To include `sto
 │           ├── malafeita.jpg
 │           ├── oquelevar.jpg
 │           ├── resort.jpg
-│           └── transfer.jpg
+│           ├── transfer.jpg
+│           └── decolar.jpg
 ├── requirements.txt
 ├── Procfile
 ├── render.yaml
