@@ -26,6 +26,11 @@ class StoryStatus(str, Enum):
     continue_ = "continue"
     pastelaria = "pastelaria"
     bibivaiafeira = "bibivaiafeira"
+    despachar = "despachar"
+    malafeita = "malafeita"
+    oquelevar = "oquelevar"
+    resort = "resort"
+    transfer = "transfer"
 
 
 STATUS_IMAGES = {
@@ -35,6 +40,11 @@ STATUS_IMAGES = {
     StoryStatus.continue_.value: "/static/images/continue.jpg",
     StoryStatus.pastelaria.value: "/static/images/pastelaria.jpg",
     StoryStatus.bibivaiafeira.value: "/static/images/bibivaiafeira.jpg",
+    StoryStatus.despachar.value: "/static/images/despachar.jpg",
+    StoryStatus.malafeita.value: "/static/images/malafeita.jpg",
+    StoryStatus.oquelevar.value: "/static/images/oquelevar.jpg",
+    StoryStatus.resort.value: "/static/images/resort.jpg",
+    StoryStatus.transfer.value: "/static/images/transfer.jpg",
 }
 
 
